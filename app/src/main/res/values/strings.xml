@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">我的待办</string>
+    <string name="main_title">我的待办</string>
+    <string name="completed_title">已完成</string>
+    <string name="settings_title">设置</string>
+    <string name="completed_entry">已完成</string>
+    <string name="add_hint">记点什么…</string>
+    <string name="add">添加</string>
+    <string name="today">今天</string>
+    <string name="tomorrow">明天</string>
+    <string name="overdue">已过期</string>
+    <string name="empty_todos">还没有待办，记一条吧</string>
+    <string name="empty_completed">还没有完成的任务</string>
+    <string name="all_done">都做完了</string>
+    <string name="delete">删除</string>
+    <string name="undo">撤销</string>
+    <string name="deleted">已删除</string>
+    <string name="edit_todo">编辑待办</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="clear_completed">清空已完成</string>
+    <string name="clear_completed_confirm">确定清空所有已完成任务？</string>
+    <string name="clear">清空</string>
+    <string name="completed_mode_title">完成后</string>
+    <string name="mode_move">移到已完成列表</string>
+    <string name="mode_inline">留在列表划线</string>
+    <string name="select_date">选择日期</string>
+    <string name="more">更多</string>
+    <string name="back">返回</string>
+    <string name="settings">设置</string>
+    <string name="scheduled_date">计划日期</string>
+    <string name="original_date">原定 %1$s</string>
+    <string name="completed_at">完成于 %1$s</string>
+    <string name="delete_todo">删除待办</string>
+    <string name="clear_completed_desc">清空已完成任务</string>
+</resources>
